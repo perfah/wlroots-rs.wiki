@@ -18,3 +18,5 @@ Here is a list of some of our changes:
 - Added informative dependency checks as well as more constructive error messages for pkg-config when building default, static and unstable, for a smoother build process.
 - Fixed errors with static build with new version of wlroots.
 - Documentation: We found faulty c_interfaces references in the official wayland-scanner documentation. We reported this and it has been updated [here](https://smithay.github.io/wayland-rs/wayland_scanner/).
+
+Note that the development has been merged to the "master" branch and not the "wlroots-sys" branch.
