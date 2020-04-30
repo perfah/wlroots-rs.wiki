@@ -10,8 +10,8 @@ The abandonment of wlroots-rs effectively meant the same thing for wlroots-sys. 
 
 Here is a list of some of our changes:
 
-- Expose all the wlr/protocols available [here](https://github.com/swaywm/wlroots/tree/master/protocol)
-- Update the exposed wlr/types to reflect the current ones available [here](https://github.com/swaywm/wlroots/tree/master/types)
+- Exposed (updated to reflect) all wlr/protocols currently available [here](https://github.com/swaywm/wlroots/tree/master/protocol)
+- Exposed (updated to reflect) all wlr/types currently available [here](https://github.com/swaywm/wlroots/tree/master/types)
 - Updated all dependencies of wlroots-sys to the current versions (including the library suite “wayland-rs” to 0.25.*)
 - Fixed a bug where wlroots-sys would not compile. The multi-crate issue is described [here](https://users.rust-lang.org/t/unable-to-compile-syntex-syntax-using-rust-1-41/37710).
 - Fixed a bug where the wlroots-sys crate would recompile every time you compile another crate that depends on wlroots-sys
