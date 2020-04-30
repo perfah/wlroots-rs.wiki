@@ -1,6 +1,6 @@
 **Background**
 
-“wlroots” is a library offering “[p]luggable, composable, unopinionated modules for building a Wayland compositor”, and “wlroots-rs” is an “attempt at rust binding” for this library, allowing people to use it in Rust. wlroots-rs depends on a “middle man”-library called wlroots-sys which automatically generates code that interfaces with the underlying C API. wlroot-rs was unfortunately abandoned during 2019 and the author wrote a piece about this [here](http://way-cooler.org/blog/2019/04/29/rewriting-way-cooler-in-c.html).
+“wlroots” is a library offering “[p]luggable, composable, unopinionated modules for building a Wayland compositor”, and “wlroots-rs” is an “attempt at rust binding” for this library, allowing people to use it in Rust. wlroots-rs depends on a “middle man”-library called wlroots-sys which automatically generates code that interfaces with the underlying C API. During 2019, wlroot-rs was unfortunately abandoned by the author who wrote a piece about this [here](http://way-cooler.org/blog/2019/04/29/rewriting-way-cooler-in-c.html). That is however not to say that need for the project vanished (there is still a lot of interest from people including myself).
 
 **Where did we come in?**
 
