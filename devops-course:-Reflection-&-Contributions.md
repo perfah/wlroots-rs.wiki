@@ -4,7 +4,7 @@
 
 **Where did we come in?**
 
-The abandonment of wlroots-rs effectively meant the same thing for wlroots-sys. That is unless someone actually decides to update wlroots-sys for standalone use. This is exactly what we have done. Our repository contains various updates, tweaks as well as some new features for standalone use. Due to the primary goal being just that - adjustment for standalone use - merging the progress back into wlroots-rs has been but a primary concern (as described in our proposal). That is not to say that the fork won’t allow for that in the future. Despite not being a primary concern, we did add a small merge request very late during the development. 
+The abandonment of wlroots-rs effectively meant the same thing for wlroots-sys. That is unless someone actually decides to update wlroots-sys for standalone use. This is exactly what we have done. Our repository contains various updates, tweaks as well as some new features for standalone use. Due to the primary goal being just that - adjustment for standalone use - merging the progress back into wlroots-rs has been but a primary concern (as described in our proposal). That is not to say that the fork won’t allow for that in the future. Despite not being a primary concern, we did add a merge request very late during the development. 
 
 **What have we done?**
 
